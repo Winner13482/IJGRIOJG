@@ -1,6 +1,5 @@
 local module = {}
 function module:extralib()
-	if game:GetService('RunService'):IsStudio() == true then return end
 	local loaded = false
 	local cached, cachedAt = nil, 0
 
